@@ -133,11 +133,16 @@ Console.Clear();
   // }
 
   // How many character(s) made their first appearance in Donkey Kong 64?
-   var Dk64Characters = characters.Where(c => c.FirstAppearance == "Donkey Kong 64");
-   Console.WriteLine($"There are {Dk64Characters.Count()} characters that made their first appearance in Donkey Kong 64");
+  //  var Dk64Characters = characters.Where(c => c.FirstAppearance == "Donkey Kong 64");
+  //  Console.WriteLine($"There are {Dk64Characters.Count()} characters that made their first appearance in Donkey Kong 64");
 
   // List the character(s) that made their first appearance in Donkey Kong 64 - return character name only.
-   foreach(var character in Dk64Characters.Select(c => c.Name))
-   {
-     Console.WriteLine($"{character} made their first appearance in Donkey Kong 64");
-   }
+  //  foreach(var character in Dk64Characters.Select(c => c.Name))
+  //  {
+  //    Console.WriteLine($"{character} made their first appearance in Donkey Kong 64");
+  //  }
+
+  // Are there any character(s) with no alias (all series)?
+    var CharactersWithNoAlias = characters.Where(c => c.Alias.Count() == 0);
+    Console.WriteLine($"There are {CharactersWithNoAlias.Count()} characters with no alias");
+
