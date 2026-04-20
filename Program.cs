@@ -144,5 +144,14 @@ Console.Clear();
 
   // Are there any character(s) with no alias (all series)?
     var CharactersWithNoAlias = characters.Where(c => c.Alias.Count() == 0);
+    if(CharactersWithNoAlias.Count() > 0) {
+      Console.WriteLine("There are characters with no alias");
+    }
+    else {
+      Console.WriteLine("There are no characters with no alias");
+    }
+
+  // How many character(s) with no alias (all series)?
     Console.WriteLine($"There are {CharactersWithNoAlias.Count()} characters with no alias");
+
 
