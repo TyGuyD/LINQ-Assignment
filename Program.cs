@@ -253,8 +253,15 @@ Console.Clear();
 // Console.WriteLine($"There are {MarioOtherSpeciesCount} characters in the Mario series with a species other than Human or Koopa");
 
 // List the character(s) in the Mario series that are something other than Human or Koopa species - return character name and species only.
-var MarioOtherSpeciesCharacters = characters.Where(c => c.Series.Contains("Mario") && !c.Species.Contains("Human") && !c.Species.Contains("Koopa"));
-foreach(var character in MarioOtherSpeciesCharacters.Select(c => new {c.Name, c.Species}))
+// var MarioOtherSpeciesCharacters = characters.Where(c => c.Series.Contains("Mario") && !c.Species.Contains("Human") && !c.Species.Contains("Koopa"));
+// foreach(var character in MarioOtherSpeciesCharacters.Select(c => new {c.Name, c.Species}))
+// {
+//   Console.WriteLine($"{character.Name} has the species of {character.Species}");
+// }
+
+// List the character(s) in the Donkey Kong series that are something other than Human or Kong species - return character name and species only.
+var DkOtherSpeciesCharacters = characters.Where(c => c.Series.Contains("Donkey Kong") && !c.Species.Contains("Human") && !c.Species.Contains("Kong"));
+foreach(var character in DkOtherSpeciesCharacters.Select(c => new {c.Name, c.Species}))
 {
   Console.WriteLine($"{character.Name} has the species of {character.Species}");
 }
