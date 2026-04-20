@@ -143,21 +143,30 @@ Console.Clear();
   //  }
 
   // Are there any character(s) with no alias (all series)?
-    var CharactersWithNoAlias = characters.Where(c => c.Alias.Count() == 0);
-    if(CharactersWithNoAlias.Count() > 0) {
-      Console.WriteLine("There are characters with no alias");
-    }
-    else {
-      Console.WriteLine("There are no characters with no alias");
-    }
+    // var CharactersWithNoAlias = characters.Where(c => c.Alias.Count() == 0);
+    // if(CharactersWithNoAlias.Count() > 0) {
+    //   Console.WriteLine("There are characters with no alias");
+    // }
+    // else {
+    //   Console.WriteLine("There are no characters with no alias");
+    // }
 
   // How many character(s) with no alias (all series)?
-    Console.WriteLine($"There are {CharactersWithNoAlias.Count()} characters with no alias");
+    // Console.WriteLine($"There are {CharactersWithNoAlias.Count()} characters with no alias");
 
   // List the character(s) with no alias (all series) - return character name, alias and series only.
-    foreach(var character in CharactersWithNoAlias.Select(c => new {c.Name, c.Alias, c.Series}))
-    {
-      Console.WriteLine($"{character.Name} appears in the {String.Join(", ", character.Series)} series with no aliases {String.Join(", ", character.Alias)}");
-    }
+    // foreach(var character in CharactersWithNoAlias.Select(c => new {c.Name, c.Alias, c.Series}))
+    // {
+    //   Console.WriteLine($"{character.Name} appears in the {String.Join(", ", character.Series)} series with no aliases {String.Join(", ", character.Alias)}");
+    // }
+
+  //  Are there any character(s) with no alias (Mario series)?
+     var MarioCharactersWithNoAlias = characters.Where(c => c.Alias.Count() == 0 && c.Series.Contains("Mario"));
+     if(MarioCharactersWithNoAlias.Count() > 0) {
+       Console.WriteLine("There are characters with no alias in the Mario series");
+     }
+     else {
+       Console.WriteLine("There are no characters with no alias in the Mario series");
+     }
 
 
