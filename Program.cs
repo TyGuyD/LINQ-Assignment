@@ -187,5 +187,11 @@ Console.Clear();
 // How many character(s) with no alias (Donkey Kong series)?
     Console.WriteLine($"There are {DkCharactersWithNoAlias.Count()} characters with no alias in the Donkey Kong series");
 
+// List the character(s) with no alias (Donkey Kong series) - return character name and alias only.
+    foreach(var character in DkCharactersWithNoAlias.Select(c => new {c.Name, c.Alias}))
+    {
+      Console.WriteLine($"{character.Name} appears in the Donkey Kong series with no aliases {String.Join(", ", character.Alias)}");
+    }
+
 
 
