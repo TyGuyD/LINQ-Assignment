@@ -161,20 +161,29 @@ Console.Clear();
     // }
 
   //  Are there any character(s) with no alias (Mario series)?
-     var MarioCharactersWithNoAlias = characters.Where(c => c.Alias.Count() == 0 && c.Series.Contains("Mario"));
-     if(MarioCharactersWithNoAlias.Count() > 0) {
-       Console.WriteLine("There are characters with no alias in the Mario series");
-     }
-     else {
-       Console.WriteLine("There are no characters with no alias in the Mario series");
-     }
+    //  var MarioCharactersWithNoAlias = characters.Where(c => c.Alias.Count() == 0 && c.Series.Contains("Mario"));
+    //  if(MarioCharactersWithNoAlias.Count() > 0) {
+    //    Console.WriteLine("There are characters with no alias in the Mario series");
+    //  }
+    //  else {
+    //    Console.WriteLine("There are no characters with no alias in the Mario series");
+    //  }
   // How many character(s) with no alias (Mario series)?
-      Console.WriteLine($"There are {MarioCharactersWithNoAlias.Count()} characters with no alias in the Mario series");
+      // Console.WriteLine($"There are {MarioCharactersWithNoAlias.Count()} characters with no alias in the Mario series");
 
   // List the character(s) with no alias (Mario series) - return character name and alias only.
-      foreach(var character in MarioCharactersWithNoAlias.Select(c => new {c.Name, c.Alias}))
-      {
-        Console.WriteLine($"{character.Name} appears in the Mario series with no aliases {String.Join(", ", character.Alias)}");
-      }
+      // foreach(var character in MarioCharactersWithNoAlias.Select(c => new {c.Name, c.Alias}))
+      // {
+      //   Console.WriteLine($"{character.Name} appears in the Mario series with no aliases {String.Join(", ", character.Alias)}");
+      // }
+// Are there any character(s) with no alias (Donkey Kong series)?
+  var DkCharactersWithNoAlias = characters.Where(c => c.Alias.Count() == 0 && c.Series.Contains("Donkey Kong"));
+  if(DkCharactersWithNoAlias.Count() > 0) {
+    Console.WriteLine("There are characters with no alias in the Donkey Kong series");
+  }
+  else {
+    Console.WriteLine("There are no characters with no alias in the Donkey Kong series");
+  }
+
 
 
