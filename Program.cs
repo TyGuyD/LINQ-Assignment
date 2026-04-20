@@ -209,8 +209,12 @@ Console.Clear();
 // Console.WriteLine($"Is there a character with the alias Winter Kong: {WinterKongAlias}");
 
 // List the character(s) that have an alias of Winter Kong - return character name and alias only.
-var WinterKongCharacters = characters.Where(c => c.Alias.Contains("Winter Kong"));
-foreach(var character in WinterKongCharacters.Select(c => new {c.Name, c.Alias}))
-{
-  Console.WriteLine($"{character.Name} has the alias Winter Kong");
-}
+// var WinterKongCharacters = characters.Where(c => c.Alias.Contains("Winter Kong"));
+// foreach(var character in WinterKongCharacters.Select(c => new {c.Name, c.Alias}))
+// {
+//   Console.WriteLine($"{character.Name} has the alias Winter Kong");
+// }
+
+// How many character(s) have a species of Kremling?
+int KremlingSpeciesCount = characters.Where(c => c.Species.Contains("Kremling")).Count();
+Console.WriteLine($"There are {KremlingSpeciesCount} characters with the species of Kremling");
