@@ -168,5 +168,7 @@ Console.Clear();
      else {
        Console.WriteLine("There are no characters with no alias in the Mario series");
      }
+  // How many character(s) with no alias (Mario series)?
+      Console.WriteLine($"There are {MarioCharactersWithNoAlias.Count()} characters with no alias in the Mario series");
 
 
