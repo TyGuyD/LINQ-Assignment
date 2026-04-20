@@ -177,21 +177,25 @@ Console.Clear();
       //   Console.WriteLine($"{character.Name} appears in the Mario series with no aliases {String.Join(", ", character.Alias)}");
       // }
 // Are there any character(s) with no alias (Donkey Kong series)?
-  var DkCharactersWithNoAlias = characters.Where(c => c.Alias.Count() == 0 && c.Series.Contains("Donkey Kong"));
-  if(DkCharactersWithNoAlias.Count() > 0) {
-    Console.WriteLine("There are characters with no alias in the Donkey Kong series");
-  }
-  else {
-    Console.WriteLine("There are no characters with no alias in the Donkey Kong series");
-  }
+  // var DkCharactersWithNoAlias = characters.Where(c => c.Alias.Count() == 0 && c.Series.Contains("Donkey Kong"));
+  // if(DkCharactersWithNoAlias.Count() > 0) {
+  //   Console.WriteLine("There are characters with no alias in the Donkey Kong series");
+  // }
+  // else {
+  //   Console.WriteLine("There are no characters with no alias in the Donkey Kong series");
+  // }
 // How many character(s) with no alias (Donkey Kong series)?
-    Console.WriteLine($"There are {DkCharactersWithNoAlias.Count()} characters with no alias in the Donkey Kong series");
+    // Console.WriteLine($"There are {DkCharactersWithNoAlias.Count()} characters with no alias in the Donkey Kong series");
 
 // List the character(s) with no alias (Donkey Kong series) - return character name and alias only.
-    foreach(var character in DkCharactersWithNoAlias.Select(c => new {c.Name, c.Alias}))
-    {
-      Console.WriteLine($"{character.Name} appears in the Donkey Kong series with no aliases {String.Join(", ", character.Alias)}");
-    }
+    // foreach(var character in DkCharactersWithNoAlias.Select(c => new {c.Name, c.Alias}))
+    // {
+    //   Console.WriteLine($"{character.Name} appears in the Donkey Kong series with no aliases {String.Join(", ", character.Alias)}");
+    // }
+
+// Do any character(s) have an alias of Snowmad King (return type must be boolean)?
+bool SnowmadKingAlias = characters.Any(c => c.Alias.Contains("Snowmad King"));
+Console.WriteLine($"Is there a character with the alias Snowmad King: {SnowmadKingAlias}");
 
 
 
