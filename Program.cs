@@ -184,6 +184,8 @@ Console.Clear();
   else {
     Console.WriteLine("There are no characters with no alias in the Donkey Kong series");
   }
+// How many character(s) with no alias (Donkey Kong series)?
+    Console.WriteLine($"There are {DkCharactersWithNoAlias.Count()} characters with no alias in the Donkey Kong series");
 
 
 
