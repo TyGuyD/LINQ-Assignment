@@ -154,4 +154,10 @@ Console.Clear();
   // How many character(s) with no alias (all series)?
     Console.WriteLine($"There are {CharactersWithNoAlias.Count()} characters with no alias");
 
+  // List the character(s) with no alias (all series) - return character name, alias and series only.
+    foreach(var character in CharactersWithNoAlias.Select(c => new {c.Name, c.Alias, c.Series}))
+    {
+      Console.WriteLine($"{character.Name} appears in the {String.Join(", ", character.Series)} series with no aliases {String.Join(", ", character.Alias)}");
+    }
+
 
