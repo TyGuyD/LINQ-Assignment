@@ -171,4 +171,10 @@ Console.Clear();
   // How many character(s) with no alias (Mario series)?
       Console.WriteLine($"There are {MarioCharactersWithNoAlias.Count()} characters with no alias in the Mario series");
 
+  // List the character(s) with no alias (Mario series) - return character name and alias only.
+      foreach(var character in MarioCharactersWithNoAlias.Select(c => new {c.Name, c.Alias}))
+      {
+        Console.WriteLine($"{character.Name} appears in the Mario series with no aliases {String.Join(", ", character.Alias)}");
+      }
+
 
