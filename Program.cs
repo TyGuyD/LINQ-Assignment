@@ -115,3 +115,9 @@ Console.Clear();
 // How many character(s) were created in 1981 (Mario series)?
  var MarioCharactersCreatedIn1981 = characters.Where(c => c.YearCreated == 1981 && c.Series.Contains("Mario"));
  Console.WriteLine($"There are {MarioCharactersCreatedIn1981.Count()} characters created in 1981 in the Mario series");
+
+// List the character(s) created in that 1981 (Mario series) - return character name only.
+ foreach(var character in MarioCharactersCreatedIn1981.Select(c => c.Name))
+ {
+   Console.WriteLine($"{character} was created in 1981 in the Mario series");
+ }
