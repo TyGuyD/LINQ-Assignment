@@ -198,9 +198,13 @@ Console.Clear();
 // Console.WriteLine($"Is there a character with the alias Snowmad King: {SnowmadKingAlias}");
 
 // List the character(s) that have an alias of Snowmad King - return character name and alias only.
-var SnowmadKingCharacters = characters.Where(c => c.Alias.Contains("Snowmad King"));
-foreach(var character in SnowmadKingCharacters.Select(c => new {c.Name, c.Alias}))
-{
-  Console.WriteLine($"{character.Name} has the alias Snowmad King");
-}
+// var SnowmadKingCharacters = characters.Where(c => c.Alias.Contains("Snowmad King"));
+// foreach(var character in SnowmadKingCharacters.Select(c => new {c.Name, c.Alias}))
+// {
+//   Console.WriteLine($"{character.Name} has the alias Snowmad King");
+// }
+
+// Do any character(s) that have an alias of Winter Kong (return type must be boolean)?
+bool WinterKongAlias = characters.Any(c => c.Alias.Contains("Winter Kong"));
+Console.WriteLine($"Is there a character with the alias Winter Kong: {WinterKongAlias}");
 
