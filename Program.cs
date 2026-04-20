@@ -231,8 +231,12 @@ Console.Clear();
 // Console.WriteLine($"There are {MarioHumanSpeciesCount} characters in the Mario series with the species of Human");
 
 // List the character(s) in the Mario series that are Human species - return character name only.
-var MarioHumanCharacters = characters.Where(c => c.Series.Contains("Mario") && c.Species.Contains("Human"));
-foreach(var character in MarioHumanCharacters.Select(c => new {c.Name}))
-{
-  Console.WriteLine($"{character.Name} has the species of Human");
-}
+// var MarioHumanCharacters = characters.Where(c => c.Series.Contains("Mario") && c.Species.Contains("Human"));
+// foreach(var character in MarioHumanCharacters.Select(c => new {c.Name}))
+// {
+//   Console.WriteLine($"{character.Name} has the species of Human");
+// }
+
+// How many character(s) in the Mario series are Koopa species?
+int MarioKoopaSpeciesCount = characters.Where(c => c.Series.Contains("Mario") && c.Species.Contains("Koopa")).Count();
+Console.WriteLine($"There are {MarioKoopaSpeciesCount} characters in the Mario series with the species of Koopa");
