@@ -220,8 +220,12 @@ Console.Clear();
 // Console.WriteLine($"There are {KremlingSpeciesCount} characters with the species of Kremling");
 
 // List the character(s) that have a species of Kremling - return character name only.
-var KremlingCharacters = characters.Where(c => c.Species.Contains("Kremling"));
-foreach(var character in KremlingCharacters.Select(c => new {c.Name}))
-{
-  Console.WriteLine($"{character.Name} has the species of Kremling");
-}
+// var KremlingCharacters = characters.Where(c => c.Species.Contains("Kremling"));
+// foreach(var character in KremlingCharacters.Select(c => new {c.Name}))
+// {
+//   Console.WriteLine($"{character.Name} has the species of Kremling");
+// }
+
+// How many character(s) in the Mario series are Human species?
+int MarioHumanSpeciesCount = characters.Where(c => c.Series.Contains("Mario") && c.Species.Contains("Human")).Count();
+Console.WriteLine($"There are {MarioHumanSpeciesCount} characters in the Mario series with the species of Human");
