@@ -123,11 +123,15 @@ Console.Clear();
 //  }
 
 // How many character(s) were created in 1981 (Donkey Kong series)?
-  var DkCharactersCreatedIn1981 = characters.Where(c => c.YearCreated == 1981 && c.Series.Contains("Donkey Kong"));
-  Console.WriteLine($"There are {DkCharactersCreatedIn1981.Count()} characters created in 1981 in the Donkey Kong series");
+  // var DkCharactersCreatedIn1981 = characters.Where(c => c.YearCreated == 1981 && c.Series.Contains("Donkey Kong"));
+  // Console.WriteLine($"There are {DkCharactersCreatedIn1981.Count()} characters created in 1981 in the Donkey Kong series");
 
 // List the character(s) created in that 1981 (Donkey Kong series) - return character name only.
-  foreach(var character in DkCharactersCreatedIn1981.Select(c => c.Name))
-  {
-    Console.WriteLine($"{character} was created in 1981 in the Donkey Kong series");
-  }
+  // foreach(var character in DkCharactersCreatedIn1981.Select(c => c.Name))
+  // {
+  //   Console.WriteLine($"{character} was created in 1981 in the Donkey Kong series");
+  // }
+
+  // How many character(s) made their first appearance in Donkey Kong 64?
+   var Dk64Characters = characters.Where(c => c.FirstAppearance == "Donkey Kong 64");
+   Console.WriteLine($"There are {Dk64Characters.Count()} characters that made their first appearance in Donkey Kong 64");
